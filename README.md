@@ -1,3 +1,7 @@
+> [!WARNING] This repository is archived. No specific vulnerability has been found, but the security approach
+> used here doesn't scale to AI assited vuln scanning. If you're using HoneySSH, please continue using it with
+> a sandbox like gVisor (mentioned below).
+
 # 🍯 HoneySSH
 
 HoneySSH is a medium interaction honeypot that provides attackers a fully simulated 
