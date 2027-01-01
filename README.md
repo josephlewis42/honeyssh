@@ -1,6 +1,11 @@
-> [!WARNING] This repository is archived. No specific vulnerability has been found, but the security approach
-> used here doesn't scale to AI assited vuln scanning. If you're using HoneySSH, please continue using it with
-> a sandbox like gVisor (mentioned below).
+> [!WARNING]
+> This repository is archived. No specific vulnerability has been found, but the security approach
+> used here doesn't scale to AI assisted vuln scanning. HoneySSH uses a mocked Linux-like runtime, shell
+> interpreter, and commands running in user space to process untrusted data. While unlikely, vulns
+> in Go's SSH implementation or encoders may allow for sandbox escape.
+>
+> If you're using HoneySSH, please continue using it with a sandbox like gVisor (mentioned below) and
+> with an unpriviliged user.
 
 # 🍯 HoneySSH
 
